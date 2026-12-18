@@ -55,6 +55,7 @@
 <h2 id="news-title">News</h2>
 <div class="updates">
 <ul>
+<li><time datetime="2027-07">July 2027</time><p>I am serving as a <a href="https://www.sigmobile.org/mobisys/2027/organizing_committee/">Web Co-Chair for ACM MobiSys 2027</a>.</p></li>
 <li><time datetime="2027">Spring 2027</time><p>I will be the instructor for <a href="https://content.cs.umass.edu/content/spring-2027-course-descriptions#256">CICS 256 – MAKE: Hands-On Introduction to Physical Computing</a> at UMass Amherst.</p></li>
 <li><time datetime="2026-12-16">Dec 2026</time><p> I have passed my PhD candidacy exam at UMass Amherst - officially a PhD candidate now!</p></li>
 <li><time datetime="2026-11-01">Nov 2026</time><p> Co-inventor on a patent application filed by Neursantys for work done during my internship in Summer 2025.</p></li>
@@ -71,6 +72,7 @@
 <li><time datetime="2025-08">Aug 2025</time><p>I completed my ML research internship at <a href="#neursantys">Neursantys</a>, where I used head motion to predict individual responses to neurostimulation.</p></li>
 <li><time datetime="2025-06">Jun 2025</time><p>ACM MobiSys published <a href="https://doi.org/10.1145/3711875.3729135">MobiChem</a>. As co-first author, I led the machine learning work on estimating fruit maturity from smartphone images.</p></li>
 <li><time datetime="2025-01">Jan 2025</time><p>My first-author paper on <a href="earsd.html">EarSD</a>, an ear-worn EEG system for seizure detection, appeared in ACM Transactions on Computing for Healthcare.</p></li>
+<li><time datetime="2024">2024</time><p>Our <a href="#split-eeg">privacy-preserving EEG poster</a> was nominated for Best Poster at IEEE BSN 2024.</p></li>
 </ul>
 </details>
 </div>
@@ -118,7 +120,7 @@
 </div>
 </section>
 <section id="projects" aria-labelledby="projects-title">
-<div class="sectionhead"><h2 id="projects-title">Selected projects</h2><a href="research.pdf">Research portfolio (PDF)</a></div>
+<div class="sectionhead"><h2 id="projects-title">Selected projects</h2></div>
 <div class="projects">
 <article id="earsd-project">
 <a class="drawing" aria-label="Read the EarSD case study" href="earsd.html"><img src="earsd-illustration.png" alt="Concept illustration of a person walking with an ear-worn sensor transmitting signals over Bluetooth" title="EarSD concept inspired by Figure 1 · Illustrative waveforms" loading="lazy"></a>
@@ -136,11 +138,11 @@
 </article>
 <article id="split-eeg">
 <a class="drawing" href="https://github.com/Aziz37/privacy_preserving_split_nn" aria-label="View the split EEG model on GitHub"><img src="eeg-fig1.png" alt="EEG processing split between wearable headgear and a cloud server" title="IEEE BSN 2024 · Fig. 1" loading="lazy"></a>
-<div class="meta">IEEE BSN 2024 · Co-first author</div>
+<div class="meta">IEEE BSN 2024 · Co-first author · Best Poster nominee</div>
 <h3>Keeping raw EEG on the headset</h3>
-<p>I co-developed a neural network that sends intermediate features to a server while keeping raw EEG on the headset. The model achieved <strong>96.25% accuracy</strong> on seizure classification.</p>
+<p>I co-developed a neural network that sends intermediate features to a server while keeping raw EEG on the headset. The complete CNN achieved <strong>96.25% test accuracy</strong> and a 94.04% F1 score on seizure classification.</p>
 <details><summary>How we chose where to split the model</summary>
-<p>We tested five split points. Moving from the second to the fourth convolutional layer improved our privacy score from 0.70 to 0.82 across six measures of information leakage. It also increased the model size on the headset from 28.12 kB to 509.62 kB.</p></details>
+<p>We evaluated five split points using a Combined Privacy Metric (CPM) that aggregates six privacy measures. Conv2 offered a compact client model (28.12 kB) with a CPM of 0.70. Conv4 gave the highest CPM (0.82) with a 509.62 kB client model.</p></details>
 <div class="evidence"><a class="more" href="https://github.com/Aziz37/privacy_preserving_split_nn">Model code</a><a class="more" href="https://doi.org/10.1109/BSN63547.2024.10780473">IEEE paper</a></div>
 </article>
 <article id="mobichem">
@@ -180,6 +182,7 @@
 <section id="teaching" aria-labelledby="teaching-title">
 <h2 id="teaching-title">Teaching &amp; mentorship</h2>
 <div class="roles">
+<article><div class="role"><div class="period">Spring 2027</div><h3>Instructor (upcoming)</h3><div>UMass Amherst</div></div><p>I will teach <a href="https://content.cs.umass.edu/content/spring-2027-course-descriptions#256">CICS 256 – MAKE: Hands-On Introduction to Physical Computing</a>.</p></article>
 <article id="mentorship">
 <div class="role"><div class="period">Jun 2024 – Present</div><h3>Undergraduate research</h3><div>UMass Amherst</div></div>
 <div><p>I’ve mentored <strong>15 undergraduates</strong> on wearable sensing and embedded ML projects, including students in the Early Research Scholars Program and Undergraduate Research Volunteers program. My mentees have presented their work at campus poster sessions.</p>
@@ -201,8 +204,10 @@
 <section id="awards" aria-labelledby="awards-title">
 <h2 id="awards-title">Awards &amp; academic service</h2>
 <dl class="awards">
+<div><dt>2027</dt><dd><strong><a href="https://www.sigmobile.org/mobisys/2027/organizing_committee/">Web Co-Chair</a></strong> for ACM MobiSys 2027.</dd></div>
 <div><dt>2026</dt><dd><strong>Peer reviewer</strong> for ACM IMWUT and IEEE Transactions on Mobile Computing.</dd></div>
 <div><dt>2025</dt><dd><strong>Dr. Dave Lomet Graduate Student Scholarship</strong> for academic excellence at UMass Amherst.</dd></div>
+<div><dt>2024</dt><dd><strong>Best Poster nominee</strong> at IEEE BSN for our <a href="#split-eeg">privacy-preserving EEG headwear research</a>.</dd></div>
 <div><dt>2023 – 2025</dt><dd><strong>Conference travel grants</strong> for ACM MobiSys (2025), IEEE BSN (2024) and UbiComp/ISWC (2023).</dd></div>
 </dl>
 </section>
