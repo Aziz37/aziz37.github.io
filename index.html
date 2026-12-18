@@ -7,6 +7,10 @@
 <meta name="description" content="Abdul Aziz, Computer Science PhD candidate at UMass Amherst. Ear-worn sensing, embedded systems and machine learning for physiological signals.">
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
 <script defer src="site.js"></script>
+<style>
+.projects .drawing {box-sizing:border-box; aspect-ratio:2.12; padding:clamp(6px,1vw,14px); background:white; border:1px solid #dce3e6}
+.projects .drawing img {display:block;width:100%;height:100%;object-fit:contain}
+</style>
 </head>
 <body id="top">
 <header><div class="wrap nav">
@@ -119,21 +123,21 @@
 <div class="sectionhead"><h2 id="projects-title">Selected projects</h2><a href="research.pdf">Research portfolio (PDF)</a></div>
 <div class="projects">
 <article id="earsd-project">
-<a class="drawing" data-plot="seizure" aria-label="Read the EarSD case study" href="earsd.html"></a>
+<a class="drawing" aria-label="Read the EarSD case study" href="earsd.html"><img src="earsd-fig6.png" alt="Standard scalp and behind-the-ear electrode placements" title="EarSD · Fig. 6" loading="lazy"></a>
 <div class="meta">ACM HEALTH 2025 · First author</div>
 <h3>EarSD · Seizure detection behind the ear</h3>
 <p>I designed a four-electrode wearable and developed a filter to remove motion artifacts from EEG. With the filter, SVM accuracy on 10-second segments rose from <strong>84.3% to 94.85%</strong>.</p>
 <a class="more" href="earsd.html">How we tested EarSD</a>
 </article>
 <article id="biologger">
-<a class="drawing" data-plot="chip" href="biologger.pdf" aria-label="Read the BioLogger technical brief (PDF)"></a>
+<a class="drawing" href="biologger.pdf" aria-label="Read the BioLogger technical brief (PDF)"><img src="biologger-power.png" alt="Average current draw for two BioLogger configurations, 74.6 and 35.8 mA" title="BioLogger technical brief" loading="lazy"></a>
 <div class="meta">WSSL BioLogger · Embedded firmware</div>
 <h3>Streaming biosignals on a wearable</h3>
 <p>I extended the ESP32-S3 firmware to buffer sensor data and stream it over Bluetooth LE. In just over three hours, the BioLogger recorded <strong>2.77 million sample events</strong> without skipping a block.</p>
 <a class="more" href="biologger.pdf">Power and streaming tests (PDF)</a>
 </article>
 <article id="split-eeg">
-<a class="drawing" data-plot="split" href="https://github.com/Aziz37/privacy_preserving_split_nn" aria-label="View the split EEG model on GitHub"></a>
+<a class="drawing" href="https://github.com/Aziz37/privacy_preserving_split_nn" aria-label="View the split EEG model on GitHub"><img src="eeg-fig1.png" alt="EEG processing split between wearable headgear and a cloud server" title="IEEE BSN 2024 · Fig. 1" loading="lazy"></a>
 <div class="meta">IEEE BSN 2024 · Co-first author</div>
 <h3>Keeping raw EEG on the headset</h3>
 <p>I co-developed a neural network that sends intermediate features to a server while keeping raw EEG on the headset. The model achieved <strong>96.25% accuracy</strong> on seizure classification.</p>
@@ -142,7 +146,7 @@
 <div class="evidence"><a class="more" href="https://github.com/Aziz37/privacy_preserving_split_nn">Model code</a><a class="more" href="https://doi.org/10.1109/BSN63547.2024.10780473">IEEE paper</a></div>
 </article>
 <article id="mobichem">
-<a class="drawing" data-plot="spectrum" href="https://doi.org/10.1145/3711875.3729135" aria-label="Read the MobiChem paper"></a>
+<a class="drawing" href="https://doi.org/10.1145/3711875.3729135" aria-label="Read the MobiChem paper"><img src="mobichem-fig5.png" alt="MobiChem optical toolkit, multispectral capture and fruit analysis pipeline" title="MobiChem · Fig. 5" loading="lazy"></a>
 <div class="meta">ACM MobiSys 2025 · Co-first author</div>
 <h3>MobiChem · Measuring ripeness by phone</h3>
 <p>I led the machine learning work on a smartphone system that images fruit in eight spectral bands. In a study of 288 fruits, maturity classification averaged <strong>91.34% accuracy</strong> across three fruit types.</p>
