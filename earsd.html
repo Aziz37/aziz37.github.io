@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EarSD | Abdul Aziz</title>
+<meta name="description" content="How a four-electrode ear-worn EEG system was evaluated alongside clinical video EEG at UT Southwestern.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<header><div class="wrap nav">
+<a class="brand" href="index.html#top"><img src="mark.svg" width="34" height="34" alt="">Abdul Aziz</a>
+<nav aria-label="Main">
+<a class="wide" href="index.html#news">News</a>
+<a href="index.html#research">Research</a>
+<a href="index.html#experience">Experience</a>
+<a class="wide" href="index.html#projects">Projects</a>
+<a href="index.html#papers">Publications</a>
+<details class="menu"><summary>More</summary>
+<div>
+<a class="compact" href="index.html#news">News</a>
+<a class="compact" href="index.html#projects">Projects</a>
+
+<a href="index.html#skills">Technical skills</a>
+<a href="index.html#teaching">Teaching &amp; mentorship</a>
+<a href="index.html#awards">Awards &amp; service</a>
+<a href="Abdul_Aziz_Research_CV.pdf">Research CV (PDF)</a>
+</div></details>
+</nav>
+<a href="mailto:abdulaziz@umass.edu" class="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contact</a>
+</div></header>
+<main class="wrap">
+<a class="back" href="index.html#research">All research</a><section id="earsd">
+<div class="label">EarSD · First author · ACM HEALTH 2025</div>
+<h1>Can four electrodes behind the ears detect seizures?</h1>
+<div class="study">
+<div><p>I designed the electrode layout, form factor and enclosure for EarSD. Two electrodes sit behind each ear, leaving the scalp free. The challenge was separating brain activity from the motion and muscle signals the electrodes also picked up.</p>
+<h2>Testing alongside clinical EEG</h2>
+<p>We worked with neurologists at UT Southwestern to compare EarSD with simultaneous clinical video EEG. The study covered 1,250 hours of device wear across 32 patients. Seven experienced seizures during monitoring. We used their recordings to evaluate seizure classification.</p>
+<h2>Removing motion artifacts</h2>
+<p>I developed a motion filter that used an inertial sensor to identify artifacts in the EEG and variational mode decomposition to separate signal components. We also used nonnegative matrix factorization to separate brain, muscle and eye activity.</p></div>
+<div class="figure"><div class="meta">EarSD · Motion artifact removal</div>
+<h3>What changed when we filtered motion?</h3>
+<p class="desc">SVM classification accuracy on EEG segments</p>
+<div class="bar">Without motion filtering<span>84.30%</span></div><div class="track"><div style="width:84.3%"></div></div>
+<div class="bar">With motion filtering<span>94.85%</span></div><div class="track"><div class="focus" style="width:94.85%"></div></div>
+<p>Accuracy increased by <strong>10.55 percentage points</strong> with the same type of classifier.</p>
+<p class="note"><a href="https://doi.org/10.1145/3703164">EarSD paper</a> · Section 6.2.3</p>
+</div></div>
+<div class="discussion"><h2>How to interpret the results</h2>
+<p>We tested the support vector machine, random forest and nearest-neighbor models by holding out one patient at a time. The convolutional neural network used a separate 80/20 split, so its scores answer a different question.</p>
+<p>The CNN detected 95.13% of seizure segments in a balanced evaluation of 10-second windows. A seizure can span many windows, so this result alone cannot tell us how many seizures the device would catch during continuous use. We ran the classifiers offline.</p>
+<a class="more" href="https://doi.org/10.1145/3703164">Read the paper in ACM Transactions on Computing for Healthcare</a></div></section></main>
+<footer id="contact"><div class="wrap">
+<div><h2>Get in touch</h2><p>I’m looking for Summer 2027 research internships in wearable sensing, time-series machine learning and on-device inference.</p></div>
+<div class="contactlinks"><a href="mailto:abdulaziz@umass.edu">abdulaziz@umass.edu</a>
+<div><a href="https://www.linkedin.com/in/abdul-aziz37/">LinkedIn</a><a href="Abdul_Aziz_Research_CV.pdf">Research CV</a><a href="#top">Back to top</a></div></div>
+</div></footer>
+</body></html>
