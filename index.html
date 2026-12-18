@@ -76,27 +76,22 @@
 </div>
 </section>
 <section id="research" aria-labelledby="directions-title">
-<div class="sectionhead"><h2 id="directions-title">Research directions</h2><a href="#projects">Selected projects</a></div>
+<div class="sectionhead"><h2 id="directions-title">Current projects</h2><a href="#projects">Selected projects</a></div>
 <div id="current" class="directions">
 <article id="silent-speech">
-<div><div class="meta">Ear-worn sensing</div>
-<h3>What can we learn from signals around the ear?</h3></div>
-<div>
-<p><strong><a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2534211" aria-label="Silent speech NSF award">Silent speech</a>.</strong> I built an earpiece that combines an in-ear motion sensor with EMG electrodes around the ear. It picked up movement during silent speech in early lab tests. I’m now testing whether those signals distinguish individual words.</p>
-<p><strong>EarSD v2.</strong> After developing <a href="earsd.html">EarSD</a> to detect seizures, I’m investigating whether combining EEG with motion and muscle signals can reveal changes before a seizure begins.</p>
-</div>
+<div><div class="meta">Ear-worn sensing · <a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2534211">NSF-funded research</a></div>
+<h3>Silent Speech Recognition</h3></div>
+<div><p>Developing an ear-worn system that combines in-ear motion sensing and around-ear EMG to recognize silent speech. Initial experiments demonstrated speech-related signal capture, and I am currently working on word-level recognition.</p></div>
+</article>
+<article id="earsd-v2">
+<div><div class="meta">Neurological monitoring</div>
+<h3>EarSD v2 – Multimodal Seizure Prediction</h3></div>
+<div><p>Extending my earlier <a href="earsd.html">EarSD</a> system using the <a href="biologger.pdf">WSSL BioLogger</a> to investigate whether multimodal physiological signals can identify changes preceding epileptic seizures.</p></div>
 </article>
 <article id="mobility">
-<div><div class="meta">Time-series machine learning</div>
-<h3>Can head motion tell us when a treatment has helped?</h3></div>
-<div><p>At Neursantys, I used a motion sensor behind the ear to measure small changes in how people sway while standing. I trained a model to predict how each person responded to stimulation and tested it on participants the model had never seen.</p>
-<a class="more" href="#neursantys">Neursantys hardware tests</a></div>
-</article>
-<article id="embedded">
-<div><div class="meta">Embedded systems</div>
-<h3>How much processing can stay on a wearable?</h3></div>
-<div><p>I study how to keep raw signals on the device while working within its power and memory limits. For seizure detection, we tested five ways to split a neural network between an EEG headset and a server. On the WSSL BioLogger, I measured how firmware and sensor settings affected battery life.</p>
-<div class="evidence"><a class="more" href="https://github.com/Aziz37/privacy_preserving_split_nn">EEG model code</a><a class="more" href="biologger.pdf">BioLogger tests (PDF)</a></div></div>
+<div><div class="meta">Time-series machine learning · Independent research</div>
+<h3>Wearable ML for Mobility Assessment</h3></div>
+<div><p>Exploring self-supervised time-series transformers and transfer learning to estimate and track changes in mobility from ear-worn IMU signals. My research focuses on generalization across individuals and recording sessions.</p></div>
 </article>
 </div>
 </section>
