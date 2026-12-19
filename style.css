@@ -134,11 +134,12 @@ h1{letter-spacing:-.055em}.intro .lead,#experiments h2{text-wrap:balance}.indust
 .paper .code{white-space:nowrap;margin-left:10px}
 .equal{font-size:.9rem;margin:0 0 20px}
 .skills,.awards{margin:28px 0 0}
-.skills{display:grid;grid-template-columns:1fr 1fr;column-gap:5%;row-gap:28px}
-.skills div{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direction:column}
-.skills dt{font-weight:700;letter-spacing:-.03em;font-size:1.32rem;margin-bottom:5px}
+.skills{display:grid;gap:14px}
+.skills>div{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:16px;align-items:baseline}
+.skills dt{font-weight:700;font-size:1rem}
 dd{margin:0;color:var(--grey);line-height:1.6}
-.skills dd+dd{margin-top:auto;padding-top:12px;font-size:.96rem;font-weight:bold;color:var(--ink)}
+.skill-tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none;margin:0;padding:0}
+.skill-tags li{background:#f4f5f4;border:1px solid var(--line);border-radius:6px;padding:3px 10px;color:var(--ink);font-size:.91rem;line-height:1.5}
 #teaching h2{margin-bottom:25px}
 .awards div{display:grid;grid-template-columns:25% 1fr;gap:14px;padding:17px 0;border-top:1px solid var(--line);align-items:baseline}
 .awards dt{font:.875rem/1.5 var(--mono);color:var(--red)}
@@ -154,7 +155,8 @@ dd{margin:0;color:var(--grey);line-height:1.6}
  .projects .drawing{aspect-ratio:2.4}
  .projects h3{font-size:1.35rem}
  .skills,.awards{margin-top:20px}
- .skills{gap:22px}
+ .skills{gap:17px}
+ .skills>div{grid-template-columns:minmax(0,1fr);gap:6px}
  .awards div{gap:5px}
  #skills,#teaching,#awards{padding-bottom:36px}
  .courses li{flex-direction:column;gap:2px}
